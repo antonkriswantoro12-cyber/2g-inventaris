@@ -1,0 +1,6 @@
+{
+  "name": "Inventaris Home Care",
+  "description": "Aplikasi manajemen dan pemantauan inventaris alat kesehatan home care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
